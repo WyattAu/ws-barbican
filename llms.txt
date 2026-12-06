@@ -1,0 +1,14 @@
+# ws-barbican
+
+> . Part of the WyattAu estate: https://wyattsnotes.wyattau.com
+
+## Crates
+
+- [ws-barbican](https://docs.rs/ws-barbican): v?, 
+
+## Docs
+
+- [ws-barbican site](https://ws-barbican.wyattau.com/)
+- [Source](https://github.com/WyattAu/ws-barbican)
+- [Wyatt's Notes hub](https://wyattsnotes.wyattau.com/)
+- [Estate tools](https://tools.wyattau.com/)
