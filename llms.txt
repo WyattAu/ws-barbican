@@ -1,10 +1,10 @@
 # ws-barbican
 
-> . Part of the WyattAu estate: https://wyattsnotes.wyattau.com
+> Barbican wrapper for ws-kit: JWT auth via header/query/cookie. Part of the WyattAu estate: https://wyattsnotes.wyattau.com
 
 ## Crates
 
-- [ws-barbican](https://docs.rs/ws-barbican): v?, 
+- [ws-barbican](https://docs.rs/ws-barbican): v0.1.6, Barbican wrapper for ws-kit: JWT auth via header/query/cookie
 
 ## Docs
 
