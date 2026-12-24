@@ -36,3 +36,6 @@ expect_used = "warn"
 
 [package.metadata.layers]
 tier = "L3"
+
+[profile.test]
+overflow-checks = true
