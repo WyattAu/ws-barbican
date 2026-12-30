@@ -25,6 +25,10 @@ tokio = { version = "1", features = ["full"] }
 proptest = "1"
 axum = { version = "0.8", features = ["ws"] }
 chrono = { version = "0.4", features = ["serde"] }
+# Estate security-posture plane (sec-kit 0.1.0), example/test only: the
+# attack-surface report generator and its drift gate, never the bridge.
+sec-graph = "=0.1.0"
+sec-inventory = "=0.1.0"
 
 [features]
 default = ["std"]
