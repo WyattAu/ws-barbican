@@ -1,6 +1,6 @@
 [package]
 name = "ws-barbican"
-version = "0.1.6"
+version = "0.2.0"
 edition = "2021"
 rust-version = "1.85"
 description = "Barbican wrapper for ws-kit: JWT auth via header/query/cookie"
@@ -14,7 +14,7 @@ readme = "README.md"
 [dependencies]
 ws-kit = { version = "1" }
 barbican = { version = "0.2" }
-tokenkit = { version = "1" }
+tokenkit = { version = "3" }
 axum = { version = "0.8", features = ["ws"] }
 tokio = { version = "1", features = ["rt", "sync"] }
 serde = { version = "1", features = ["derive"] }
